@@ -1,0 +1,166 @@
+CITYMIND-RISK | MANUAL ACCEPTANCE TESTS
+Run the app locally from the project root:
+.venv/bin/python -m streamlit run app.py --server.address=127.0.0.1 --server.port=8501 --server.headless=true
+Open http://127.0.0.1:8501.
+
+Use the saved model and data that come with this project.
+Set Medium multiplier to 1.25 and High multiplier to 1.50 before every allocation case unless stated.
+Choose the Monday in the Origin week selector. The app forecasts the following Monday's week.
+For 25 Oct 2026 (Sunday), use 19 Oct 2026. Its target is 26 Oct 2026.
+For 25 Oct 2025 (Saturday), its 20 Oct 2025 origin is a reserved gap and is absent.
+Use 27 Oct 2025 for the first selectable held-out origin after that gap.
+Match every H3 ID in Patrol locations. Compare percentages rounded to 2 places and probability cards to 1 place.
+Record your result and screenshot after each case.
+
+01  October example, last held-out week
+Patrol Allocation | Origin 19 Oct 2026 | Units 10 | Radius 1 | Run allocation.
+Target 2026-10-26 | Patrol units 10 | Worst reachable High cost 21.75 | Unreachable High cells 1 | Expected risk covered 198.8.
+Open Patrol locations and compare these H3 cells and community areas.
+  882664c1e7fffff  Near North Side
+  882664c809fffff  Austin
+  882664c811fffff  Austin
+  882664c8c9fffff  North Lawndale
+  882664c8d5fffff  South Lawndale
+  882664cc03fffff  Woodlawn
+  882664cc35fffff  Englewood
+  882664cc4dfffff  Grand Boulevard
+  882664ccedfffff  Greater Grand Crossing
+  882664cea7fffff  South Shore
+Expected coverage: Model-based 24.69% | Random 8.09% | Last-week hotspots 19.89% | Training average 17.01%.
+Actual / Pass or Fail / Screenshot: ____________________________________
+
+02  First held-out week
+Patrol Allocation | Origin 27 Oct 2025 | Units 10 | Radius 1 | Run allocation.
+Target 2025-11-03 | Patrol units 10 | Worst reachable High cost 21.75 | Unreachable High cells 1 | Expected risk covered 198.2.
+Open Patrol locations and compare these H3 cells and community areas.
+  882664c1e7fffff  Near North Side
+  882664c803fffff  Austin
+  882664c8c9fffff  North Lawndale
+  882664c8d5fffff  South Lawndale
+  882664cc27fffff  West Englewood
+  882664cc3bfffff  Greater Grand Crossing
+  882664cc4dfffff  Grand Boulevard
+  882664cd03fffff  Chicago Lawn
+  882664cdc3fffff  Auburn Gresham
+  882664cea7fffff  South Shore
+Expected coverage: Model-based 24.08% | Random 8.09% | Last-week hotspots 17.73% | Training average 15.96%.
+Actual / Pass or Fail / Screenshot: ____________________________________
+
+03  Final forecast without an observed target
+Patrol Allocation | Origin 26 Oct 2026 | Units 10 | Radius 1 | Run allocation.
+Target 2026-11-02 | Patrol units 10 | Worst reachable High cost 21.75 | Unreachable High cells 1 | Expected risk covered 199.7.
+Open Patrol locations and compare these H3 cells and community areas.
+  882664c1e7fffff  Near North Side
+  882664c809fffff  Austin
+  882664c811fffff  Austin
+  882664c8c9fffff  North Lawndale
+  882664cae7fffff  Humboldt Park
+  882664cc03fffff  Woodlawn
+  882664cc35fffff  Englewood
+  882664cc4dfffff  Grand Boulevard
+  882664ccedfffff  Greater Grand Crossing
+  882664cea7fffff  South Shore
+Expected message: Coverage is unavailable for this forecast because the target week's counts are missing.
+Actual / Pass or Fail / Screenshot: ____________________________________
+
+04  Lower patrol boundary
+Patrol Allocation | Origin 27 Oct 2025 | Units 1 | Radius 1 | Run allocation.
+Target 2025-11-03 | Patrol units 1 | Worst reachable High cost 36.75 | Unreachable High cells 1 | Expected risk covered 20.5.
+Open Patrol locations and compare these H3 cells and community areas.
+  882664c8c9fffff  North Lawndale
+Expected coverage: Model-based 2.90% | Random 0.79% | Last-week hotspots 3.04% | Training average 2.82%.
+Actual / Pass or Fail / Screenshot: ____________________________________
+
+05  Upper patrol and radius boundaries
+Patrol Allocation | Origin 27 Oct 2025 | Units 20 | Radius 3 | Run allocation.
+Target 2025-11-03 | Patrol units 20 | Worst reachable High cost 6.00 | Unreachable High cells 1 | Expected risk covered 1359.9.
+Open Patrol locations and compare these H3 cells and community areas.
+  882664521dfffff  Garfield Ridge
+  88266452dbfffff  Ashburn
+  8826645603fffff  West Pullman
+  882664c161fffff  Lake View
+  882664c809fffff  Austin
+  882664ca17fffff  Logan Square
+  882664ca61fffff  Irving Park
+  882664cab5fffff  North Lawndale
+  882664cadbfffff  West Town
+  882664cb07fffff  Dunning
+  882664cc23fffff  Englewood
+  882664cc59fffff  Hyde Park
+  882664cc9bfffff  South Deering
+  882664ccc7fffff  Avalon Park
+  882664cd0dfffff  Gage Park
+  882664cd91fffff  Washington Heights
+  882664cf15fffff  New City
+  882664cf43fffff  Armour Square
+  882664d8e3fffff  West Ridge
+  882664d9a5fffff  Norwood Park
+Expected coverage: Model-based 93.86% | Random 56.68% | Last-week hotspots 56.57% | Training average 50.78%.
+Actual / Pass or Fail / Screenshot: ____________________________________
+
+06  Predict and explain a High cell
+Predict a Cell | Origin 27 Oct 2025 | Community area Loop | Cell 882664c1a9fffff | Explain class High.
+Expected title High risk · Loop.
+Probability cards: Low 0.0% | Medium 0.1% | High 99.9%.
+Under Feature values and contributions, the leading High-class contributions are:
+  sum_12w +3.0080
+  sum_4w +0.6613
+  nbr_sum_4w +0.2666
+Displayed bias -1.924. Under Observed incident history, exact lags 1/4/12 = 17/20/22 and four-week mean 19.25.
+Actual / Pass or Fail / Screenshot: ____________________________________
+
+07  Invalid patrol inputs
+Patrol Allocation | Use radius 1 | Try each unit value and click Run allocation.
+0, 21 or 500 → Patrol units must be between 1 and 20.
+abc → Patrol units must be a number.
+Blank → Enter a whole number for patrol units.
+2.5 → Patrol units must be a finite whole number.
+Expected a red validation message and no new plan.
+Actual / Pass or Fail / Screenshot: ____________________________________
+
+08  Invalid radius and replay length
+Patrol Allocation | Units 10 | Radius 0 or 4 | Run allocation → Coverage radius must be between 1 and 3 hops.
+Simulation | Replay weeks 0 or 21 | Run simulation → Simulation steps must be between 1 and 20.
+Actual / Pass or Fail / Screenshot: ____________________________________
+
+09  Repeatability and immediate response cost
+Repeat case 02. Click Run allocation again. The ten H3 IDs and all four coverage values match case 02.
+Keep Medium at 1.25, move High from 1.50 to 3.00, and leave the same origin selected. Worst reachable High cost changes from 21.75 to 28.25 immediately.
+Patrol locations and observed coverage match case 02. Reset High to 1.50 before the next case.
+Actual / Pass or Fail / Screenshot: ____________________________________
+
+10  Risk map shares the patrol plan
+Complete case 02. Keep 27 Oct 2025 selected and open Risk Map.
+Enable Road network and Patrol coverage. Expected colored H3 cells, major road lines, blue one-hop coverage outlines and 10 P markers.
+Choose Neighborhood clusters and expand Neighborhood group profiles. Expected six named groups.
+Actual / Pass or Fail / Screenshot: ____________________________________
+
+11  Replay the first twelve held-out weeks
+Simulation | Replay weeks 12 | Patrol units 10 | Coverage radius 1 | Run simulation.
+Expected 12 rows and 40 moves in Weekly coverage and response-cost table.
+First origin 2025-10-27; final origin 2026-01-12, with target 2026-01-19.
+First/last model coverage 24.08% / 26.14%.
+Live event log shows forecast update, edge-cost recomputation, patrol movements and incident coverage.
+After replay the sidebar selects the final origin.
+Actual / Pass or Fail / Screenshot: ____________________________________
+
+12  Review held-out model performance
+Model Evaluation | Check the Test rows and the Test confusion matrix.
+LightGBM macro-F1 0.6311; last-week baseline 0.5619.
+LightGBM test accuracy 65.28%; severe error rate 4.72%.
+Confusion matrix rows are actual Low, Medium, High. Columns are predicted in the same order.
+  [12634, 2828, 1041]
+  [3920, 4825, 3406]
+  [966, 2588, 10276]
+Expand Patrol coverage across the test year. Expected 52 weeks and mean coverage rounded:
+  Model-based 25.61%; Random 8.10%; Last-week hotspots 19.09%; Training average 17.17%.
+Actual / Pass or Fail / Screenshot: ____________________________________
+
+13  Overview and date boundaries
+Overview shows 728,577 cleaned incidents, 817 modeled cells and held-out macro-F1 0.6311.
+The origin selector offers available Mondays. It omits reserved gap weeks and arbitrary dates.
+The final forecast origin is 26 Oct 2026.
+Actual / Pass or Fail / Screenshot: ____________________________________
+
+Automated comparisons use the saved expectations in tests/fixtures/phase10_expected.json.
+Run .venv/bin/python -m pytest -v to repeat the checks. See test_log.txt for recorded evidence.
