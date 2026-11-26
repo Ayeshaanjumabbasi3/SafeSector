@@ -1,0 +1,339 @@
+{
+  "allocations": {
+    "first_test": {
+      "origin": "2025-10-27",
+      "target": "2025-11-03",
+      "units": 10,
+      "radius": 1,
+      "high_multiplier": 1.5,
+      "patrol_cells": [
+        "882664c1e7fffff",
+        "882664c803fffff",
+        "882664c8c9fffff",
+        "882664c8d5fffff",
+        "882664cc27fffff",
+        "882664cc3bfffff",
+        "882664cc4dfffff",
+        "882664cd03fffff",
+        "882664cdc3fffff",
+        "882664cea7fffff"
+      ],
+      "communities": [
+        "Near North Side",
+        "Austin",
+        "North Lawndale",
+        "South Lawndale",
+        "West Englewood",
+        "Greater Grand Crossing",
+        "Grand Boulevard",
+        "Chicago Lawn",
+        "Auburn Gresham",
+        "South Shore"
+      ],
+      "worst_reachable_high_cost": 21.75,
+      "unreachable_high": 1,
+      "expected_risk": 198.22703203984793,
+      "coverage": {
+        "model": 0.240819209039548,
+        "random": 0.08093573446327684,
+        "last_week": 0.1772598870056497,
+        "historical": 0.1596045197740113
+      }
+    },
+    "last_test": {
+      "origin": "2026-10-19",
+      "target": "2026-10-26",
+      "units": 10,
+      "radius": 1,
+      "high_multiplier": 1.5,
+      "patrol_cells": [
+        "882664c1e7fffff",
+        "882664c809fffff",
+        "882664c811fffff",
+        "882664c8c9fffff",
+        "882664c8d5fffff",
+        "882664cc03fffff",
+        "882664cc35fffff",
+        "882664cc4dfffff",
+        "882664ccedfffff",
+        "882664cea7fffff"
+      ],
+      "communities": [
+        "Near North Side",
+        "Austin",
+        "Austin",
+        "North Lawndale",
+        "South Lawndale",
+        "Woodlawn",
+        "Englewood",
+        "Grand Boulevard",
+        "Greater Grand Crossing",
+        "South Shore"
+      ],
+      "worst_reachable_high_cost": 21.75,
+      "unreachable_high": 1,
+      "expected_risk": 198.8417226338877,
+      "coverage": {
+        "model": 0.2468811556139199,
+        "random": 0.08094878529218648,
+        "last_week": 0.1989494418910046,
+        "historical": 0.170059093893631
+      }
+    },
+    "forecast_only": {
+      "origin": "2026-10-26",
+      "target": "2026-11-02",
+      "units": 10,
+      "radius": 1,
+      "high_multiplier": 1.5,
+      "patrol_cells": [
+        "882664c1e7fffff",
+        "882664c809fffff",
+        "882664c811fffff",
+        "882664c8c9fffff",
+        "882664cae7fffff",
+        "882664cc03fffff",
+        "882664cc35fffff",
+        "882664cc4dfffff",
+        "882664ccedfffff",
+        "882664cea7fffff"
+      ],
+      "communities": [
+        "Near North Side",
+        "Austin",
+        "Austin",
+        "North Lawndale",
+        "Humboldt Park",
+        "Woodlawn",
+        "Englewood",
+        "Grand Boulevard",
+        "Greater Grand Crossing",
+        "South Shore"
+      ],
+      "worst_reachable_high_cost": 21.75,
+      "unreachable_high": 1,
+      "expected_risk": 199.72329359378674,
+      "coverage": null
+    },
+    "one_unit": {
+      "origin": "2025-10-27",
+      "target": "2025-11-03",
+      "units": 1,
+      "radius": 1,
+      "high_multiplier": 1.5,
+      "patrol_cells": [
+        "882664c8c9fffff"
+      ],
+      "communities": [
+        "North Lawndale"
+      ],
+      "worst_reachable_high_cost": 36.75,
+      "unreachable_high": 1,
+      "expected_risk": 20.51833769748946,
+      "coverage": {
+        "model": 0.028954802259887006,
+        "random": 0.007856638418079097,
+        "last_week": 0.03036723163841808,
+        "historical": 0.02824858757062147
+      }
+    },
+    "twenty_units": {
+      "origin": "2025-10-27",
+      "target": "2025-11-03",
+      "units": 20,
+      "radius": 3,
+      "high_multiplier": 1.5,
+      "patrol_cells": [
+        "882664521dfffff",
+        "88266452dbfffff",
+        "8826645603fffff",
+        "882664c161fffff",
+        "882664c809fffff",
+        "882664ca17fffff",
+        "882664ca61fffff",
+        "882664cab5fffff",
+        "882664cadbfffff",
+        "882664cb07fffff",
+        "882664cc23fffff",
+        "882664cc59fffff",
+        "882664cc9bfffff",
+        "882664ccc7fffff",
+        "882664cd0dfffff",
+        "882664cd91fffff",
+        "882664cf15fffff",
+        "882664cf43fffff",
+        "882664d8e3fffff",
+        "882664d9a5fffff"
+      ],
+      "communities": [
+        "Garfield Ridge",
+        "Ashburn",
+        "West Pullman",
+        "Lake View",
+        "Austin",
+        "Logan Square",
+        "Irving Park",
+        "North Lawndale",
+        "West Town",
+        "Dunning",
+        "Englewood",
+        "Hyde Park",
+        "South Deering",
+        "Avalon Park",
+        "Gage Park",
+        "Washington Heights",
+        "New City",
+        "Armour Square",
+        "West Ridge",
+        "Norwood Park"
+      ],
+      "worst_reachable_high_cost": 6.0,
+      "unreachable_high": 1,
+      "expected_risk": 1359.8514827212095,
+      "coverage": {
+        "model": 0.9385593220338984,
+        "random": 0.5668467514124294,
+        "last_week": 0.565677966101695,
+        "historical": 0.507768361581921
+      }
+    },
+    "higher_multiplier": {
+      "origin": "2025-10-27",
+      "target": "2025-11-03",
+      "units": 10,
+      "radius": 1,
+      "high_multiplier": 3.0,
+      "patrol_cells": [
+        "882664c1e7fffff",
+        "882664c803fffff",
+        "882664c8c9fffff",
+        "882664c8d5fffff",
+        "882664cc27fffff",
+        "882664cc3bfffff",
+        "882664cc4dfffff",
+        "882664cd03fffff",
+        "882664cdc3fffff",
+        "882664cea7fffff"
+      ],
+      "communities": [
+        "Near North Side",
+        "Austin",
+        "North Lawndale",
+        "South Lawndale",
+        "West Englewood",
+        "Greater Grand Crossing",
+        "Grand Boulevard",
+        "Chicago Lawn",
+        "Auburn Gresham",
+        "South Shore"
+      ],
+      "worst_reachable_high_cost": 28.25,
+      "unreachable_high": 1,
+      "expected_risk": 198.22703203984793,
+      "coverage": {
+        "model": 0.240819209039548,
+        "random": 0.08093573446327684,
+        "last_week": 0.1772598870056497,
+        "historical": 0.1596045197740113
+      }
+    }
+  },
+  "cell_prediction": {
+    "origin": "2025-10-27",
+    "cell": "882664c1a9fffff",
+    "community": "Loop",
+    "area_id": 32,
+    "level": "High",
+    "probabilities": {
+      "Low": 0.00036858464143640923,
+      "Medium": 0.0010651719168037292,
+      "High": 0.9985662434417598
+    },
+    "top_high_contributions": {
+      "sum_12w": 3.0079774886713397,
+      "sum_4w": 0.6612726600983524,
+      "nbr_sum_4w": 0.26659467273619597,
+      "road_km": 0.21425700910360915,
+      "city_cnt_1w": 0.13923389854276147,
+      "nbr_cnt_1w": 0.13108501238093204,
+      "cnt_prev": 0.11459286449431257,
+      "woy_sin": -0.05907605008285105
+    },
+    "bias": -1.9236702713046916,
+    "observed": {
+      "lag_1w": 17.0,
+      "lag_4w": 20.0,
+      "lag_12w": 22.0,
+      "mean_4w": 19.25
+    }
+  },
+  "simulation": {
+    "steps": 12,
+    "units": 10,
+    "radius": 1,
+    "first_origin": "2025-10-27",
+    "last_origin": "2026-01-12",
+    "last_target": "2026-01-19",
+    "moves": 40,
+    "mean_coverage": {
+      "coverage_model": 0.25247754827043406,
+      "coverage_random": 0.08110288156303595,
+      "coverage_last_week_hot": 0.1956602377302518,
+      "coverage_historical_hot": 0.16802064699438832
+    },
+    "first": {
+      "coverage_model": 0.240819209039548,
+      "coverage_random": 0.0809357344632768,
+      "coverage_last_week_hot": 0.1772598870056497,
+      "coverage_historical_hot": 0.1596045197740113
+    },
+    "last": {
+      "coverage_model": 0.2613636363636363,
+      "coverage_random": 0.081638986013986,
+      "coverage_last_week_hot": 0.1826923076923076,
+      "coverage_historical_hot": 0.1590909090909091
+    }
+  },
+  "evaluation": {
+    "model": {
+      "macro_f1": 0.6311,
+      "accuracy": 0.6528,
+      "recall": {
+        "Low": 0.7656,
+        "Medium": 0.3971,
+        "High": 0.743
+      },
+      "precision": {
+        "Low": 0.7211,
+        "Medium": 0.4711,
+        "High": 0.698
+      },
+      "support": {
+        "Low": 16503,
+        "Medium": 12151,
+        "High": 13830
+      },
+      "ordinal_mae": 0.3944,
+      "severe_error_rate": 0.0472,
+      "confusion_matrix_rows_true_cols_pred": [
+        [
+          12634,
+          2828,
+          1041
+        ],
+        [
+          3920,
+          4825,
+          3406
+        ],
+        [
+          966,
+          2588,
+          10276
+        ]
+      ]
+    },
+    "baseline_macro_f1": 0.5619,
+    "year_weeks": 52
+  }
+}
