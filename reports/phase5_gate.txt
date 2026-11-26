@@ -1,0 +1,17 @@
+Verified 365,199 origin rows and 24 finite ordered float32 features.
+Rows by split train 279,414, val 42,484, test 42,484, unlabeled 817
+Every next-week level and count agrees with the original panel. Only the final origin has blank targets.
+Static features and the one-hot cluster assignments match the upstream artifacts.
+Cutoff replay matched all 817 cells at each tested origin.
+  first train — 2018-03-26
+  first val — 2024-10-21
+  first test — 2025-10-27
+  first unlabeled — 2026-10-26
+  last test — 2026-10-19
+Next-week class shares by split
+         Low  Medium   High
+split                      
+train 37.76%  29.73% 32.51%
+val   38.21%  29.36% 32.43%
+test  38.85%  28.60% 32.55%
+PHASE 5 PASSED
