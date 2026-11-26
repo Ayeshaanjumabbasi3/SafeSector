@@ -1,0 +1,13 @@
+.venv/
+venv/
+data/raw/
+data/processed/crimes_clean.parquet
+__pycache__/
+*.pyc
+.pytest_cache/
+.streamlit/secrets.toml
+.env
+.env.*
+.agents/
+.aws/
+.codex/

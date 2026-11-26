@@ -1,0 +1,7 @@
+-r requirements.txt
+threadpoolctl==3.8.0
+matplotlib==3.11.2
+geopandas==1.2.0
+osmnx[pbf]==2.2.0
+osmium==4.3.2
+pytest==9.2.0

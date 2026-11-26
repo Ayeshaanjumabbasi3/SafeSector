@@ -1,0 +1,11 @@
+streamlit==1.67.0
+altair==6.3.0
+pandas==2.3.3
+numpy==2.5.5
+pyarrow==22.0.0
+scikit-learn==1.9.1
+lightgbm==4.7.0
+h3==4.3.1
+networkx==3.7
+joblib==1.6.0
+shapely==2.2.0
