@@ -1,0 +1,111 @@
+Step 1 | Origin 2025-10-27 forecast updated for 817 cells (371 High)
+Step 1 | edge costs recomputed (Low ×1.0, Medium ×1.25, High ×1.5)
+Step 1 | patrol unit placed at 882664c1e7fffff
+Step 1 | patrol unit placed at 882664c803fffff
+Step 1 | patrol unit placed at 882664c8c9fffff
+Step 1 | patrol unit placed at 882664c8d5fffff
+Step 1 | patrol unit placed at 882664cc27fffff
+Step 1 | patrol unit placed at 882664cc3bfffff
+Step 1 | patrol unit placed at 882664cc4dfffff
+Step 1 | patrol unit placed at 882664cd03fffff
+Step 1 | patrol unit placed at 882664cdc3fffff
+Step 1 | patrol unit placed at 882664cea7fffff
+Step 1 | 10 patrol units at radius 1 covered 198.23 expected risk
+Step 1 | actual incidents revealed with 24.08% coverage
+Step 1 | response-cost check found 1 unreachable High cells
+Step 2 | Origin 2025-11-03 forecast updated for 817 cells (367 High)
+Step 2 | edge costs recomputed (Low ×1.0, Medium ×1.25, High ×1.5)
+Step 2 | patrol unit moved from 882664c8c9fffff to 882664c8c3fffff
+Step 2 | patrol unit moved from 882664c8d5fffff to 882664caa7fffff
+Step 2 | patrol unit moved from 882664cc27fffff to 882664cc01fffff
+Step 2 | patrol unit moved from 882664cd03fffff to 882664cc23fffff
+Step 2 | 10 patrol units at radius 1 covered 198.93 expected risk
+Step 2 | actual incidents revealed with 25.57% coverage
+Step 2 | response-cost check found 1 unreachable High cells
+Step 3 | Origin 2025-11-10 forecast updated for 817 cells (330 High)
+Step 3 | edge costs recomputed (Low ×1.0, Medium ×1.25, High ×1.5)
+Step 3 | patrol unit moved from 882664c8c3fffff to 882664c8c9fffff
+Step 3 | patrol unit moved from 882664caa7fffff to 882664c8d5fffff
+Step 3 | patrol unit moved from 882664cc23fffff to 882664cd03fffff
+Step 3 | patrol unit moved from 882664cdc3fffff to 882664cdcbfffff
+Step 3 | 10 patrol units at radius 1 covered 197.64 expected risk
+Step 3 | actual incidents revealed with 27.19% coverage
+Step 3 | response-cost check found 1 unreachable High cells
+Step 4 | Origin 2025-11-17 forecast updated for 817 cells (215 High)
+Step 4 | edge costs recomputed (Low ×1.0, Medium ×1.25, High ×1.5)
+Step 4 | patrol unit moved from 882664c803fffff to 882664c809fffff
+Step 4 | patrol unit moved from 882664cc01fffff to 882664c815fffff
+Step 4 | patrol unit moved from 882664cc3bfffff to 882664cc15fffff
+Step 4 | patrol unit moved from 882664cdcbfffff to 882664cc35fffff
+Step 4 | 10 patrol units at radius 1 covered 193.03 expected risk
+Step 4 | actual incidents revealed with 25.66% coverage
+Step 4 | response-cost check found 1 unreachable High cells
+Step 5 | Origin 2025-11-24 forecast updated for 817 cells (331 High)
+Step 5 | edge costs recomputed (Low ×1.0, Medium ×1.25, High ×1.5)
+Step 5 | patrol unit moved from 882664c8c9fffff to 882664c8c3fffff
+Step 5 | patrol unit moved from 882664c8d5fffff to 882664caa7fffff
+Step 5 | patrol unit moved from 882664cc15fffff to 882664cc3bfffff
+Step 5 | patrol unit moved from 882664cc35fffff to 882664cdcbfffff
+Step 5 | 10 patrol units at radius 1 covered 198.76 expected risk
+Step 5 | actual incidents revealed with 24.07% coverage
+Step 5 | response-cost check found 1 unreachable High cells
+Step 6 | Origin 2025-12-01 forecast updated for 817 cells (262 High)
+Step 6 | edge costs recomputed (Low ×1.0, Medium ×1.25, High ×1.5)
+Step 6 | patrol unit moved from 882664c809fffff to 882664c803fffff
+Step 6 | patrol unit moved from 882664c815fffff to 882664c8c9fffff
+Step 6 | patrol unit moved from 882664c8c3fffff to 882664cc01fffff
+Step 6 | patrol unit moved from 882664caa7fffff to 882664cc23fffff
+Step 6 | patrol unit moved from 882664cdcbfffff to 882664cdc3fffff
+Step 6 | 10 patrol units at radius 1 covered 195.29 expected risk
+Step 6 | actual incidents revealed with 26.39% coverage
+Step 6 | response-cost check found 1 unreachable High cells
+Step 7 | Origin 2025-12-08 forecast updated for 817 cells (340 High)
+Step 7 | edge costs recomputed (Low ×1.0, Medium ×1.25, High ×1.5)
+Step 7 | patrol unit moved from 882664cdc3fffff to 882664c8d5fffff
+Step 7 | 10 patrol units at radius 1 covered 197.37 expected risk
+Step 7 | actual incidents revealed with 21.51% coverage
+Step 7 | response-cost check found 2 unreachable High cells
+Step 8 | Origin 2025-12-15 forecast updated for 817 cells (262 High)
+Step 8 | edge costs recomputed (Low ×1.0, Medium ×1.25, High ×1.5)
+Step 8 | patrol unit moved from 882664c803fffff to 882664c809fffff
+Step 8 | patrol unit moved from 882664c8d5fffff to 882664c815fffff
+Step 8 | patrol unit moved from 882664cc01fffff to 882664cc1dfffff
+Step 8 | patrol unit moved from 882664cc23fffff to 882664cc27fffff
+Step 8 | patrol unit moved from 882664cc3bfffff to 882664cc31fffff
+Step 8 | patrol unit moved from 882664cd03fffff to 882664cce9fffff
+Step 8 | 10 patrol units at radius 1 covered 195.62 expected risk
+Step 8 | actual incidents revealed with 25.56% coverage
+Step 8 | response-cost check found 1 unreachable High cells
+Step 9 | Origin 2025-12-22 forecast updated for 817 cells (343 High)
+Step 9 | edge costs recomputed (Low ×1.0, Medium ×1.25, High ×1.5)
+Step 9 | patrol unit moved from 882664c809fffff to 882664c803fffff
+Step 9 | patrol unit moved from 882664c815fffff to 882664cdc3fffff
+Step 9 | 10 patrol units at radius 1 covered 197.76 expected risk
+Step 9 | actual incidents revealed with 26.56% coverage
+Step 9 | response-cost check found 1 unreachable High cells
+Step 10 | Origin 2025-12-29 forecast updated for 817 cells (372 High)
+Step 10 | edge costs recomputed (Low ×1.0, Medium ×1.25, High ×1.5)
+Step 10 | patrol unit moved from 882664c803fffff to 882664c809fffff
+Step 10 | patrol unit moved from 882664cc1dfffff to 882664c815fffff
+Step 10 | patrol unit moved from 882664cc27fffff to 882664cc01fffff
+Step 10 | patrol unit moved from 882664cc31fffff to 882664cc23fffff
+Step 10 | patrol unit moved from 882664cce9fffff to 882664cc3bfffff
+Step 10 | 10 patrol units at radius 1 covered 198.89 expected risk
+Step 10 | actual incidents revealed with 25.14% coverage
+Step 10 | response-cost check found 1 unreachable High cells
+Step 11 | Origin 2026-01-05 forecast updated for 817 cells (368 High)
+Step 11 | edge costs recomputed (Low ×1.0, Medium ×1.25, High ×1.5)
+Step 11 | allocation unchanged
+Step 11 | 10 patrol units at radius 1 covered 198.44 expected risk
+Step 11 | actual incidents revealed with 25.11% coverage
+Step 11 | response-cost check found 1 unreachable High cells
+Step 12 | Origin 2026-01-12 forecast updated for 817 cells (314 High)
+Step 12 | edge costs recomputed (Low ×1.0, Medium ×1.25, High ×1.5)
+Step 12 | patrol unit moved from 882664c809fffff to 882664c803fffff
+Step 12 | patrol unit moved from 882664c815fffff to 882664cc1dfffff
+Step 12 | patrol unit moved from 882664cc01fffff to 882664cc27fffff
+Step 12 | patrol unit moved from 882664cc23fffff to 882664cc31fffff
+Step 12 | patrol unit moved from 882664cc3bfffff to 882664cce9fffff
+Step 12 | 10 patrol units at radius 1 covered 195.34 expected risk
+Step 12 | actual incidents revealed with 26.14% coverage
+Step 12 | response-cost check found 1 unreachable High cells

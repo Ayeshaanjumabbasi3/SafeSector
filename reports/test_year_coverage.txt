@@ -1,0 +1,9 @@
+Held-out coverage across 52 test weeks with 10 units and a 1-hop radius
+Model-based allocation 25.61%
+Random placement (200 trials) 8.10%
+Last-week hotspots 19.09%
+Training-average hotspots 17.17%
+Model coverage exceeded random placement (200 trials) in 52 of 52 weeks.
+Model coverage exceeded last-week hotspots in 52 of 52 weeks.
+Model coverage exceeded training-average hotspots in 52 of 52 weeks.
+Weeks with unreachable High-risk cells 36
