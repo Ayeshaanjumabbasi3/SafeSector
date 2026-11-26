@@ -1,0 +1,7 @@
+Saved LightGBM load verified for 24 ordered features and classes [0, 1, 2].
+Forecast probability check passed on final-week inputs.
+Validation and test metrics reconcile with the saved predictions.
+Validation macro-F1 0.6412 | Baseline 0.5612
+Test macro-F1 0.6311 | Baseline 0.5619
+Test ordinal MAE 0.3944 | Severe error rate 4.72%
+PHASE 6 PASSED

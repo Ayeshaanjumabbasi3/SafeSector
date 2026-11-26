@@ -1,0 +1,15 @@
+CityMind-Risk Phase 6 classifier evaluation
+The models use training weeks for fitting. LightGBM uses validation log loss for early stopping and validation macro-F1 to choose settings.
+Logistic regression gives a linear reference. Boosted trees can model nonlinear interactions among the tabular features and support feature attribution.
+Validation macro-F1
+  baseline_last_week_level 0.5612
+  logistic_regression 0.6246
+  lightgbm 0.6412
+Held-out results
+  LightGBM macro-F1 0.6311 | Last-week baseline 0.5619
+  Difference +0.0692
+  LightGBM accuracy 65.28%, ordinal MAE 0.3944, severe error rate 4.72%
+Lowest test recall was Medium at 39.71%.
+Cluster 4 had the highest mean ordinal error (0.4810).
+Cell 882664cf4dfffff had the highest mean ordinal error among tested cells (0.8846).
+The Phase 3 geographic features use fixed snapshots across historical weeks.

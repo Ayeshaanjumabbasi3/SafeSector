@@ -1,0 +1,84 @@
+{
+  "baseline_last_week_level": {
+    "macro_f1": 0.5619,
+    "accuracy": 0.575,
+    "recall": {
+      "Low": 0.659,
+      "Medium": 0.3852,
+      "High": 0.6416
+    },
+    "precision": {
+      "Low": 0.659,
+      "Medium": 0.3854,
+      "High": 0.6413
+    },
+    "support": {
+      "Low": 16503,
+      "Medium": 12151,
+      "High": 13830
+    },
+    "ordinal_mae": 0.4984,
+    "severe_error_rate": 0.0735,
+    "confusion_matrix_rows_true_cols_pred": [
+      [
+        10876,
+        4070,
+        1557
+      ],
+      [
+        4064,
+        4680,
+        3407
+      ],
+      [
+        1564,
+        3392,
+        8874
+      ]
+    ]
+  },
+  "lightgbm": {
+    "macro_f1": 0.6311,
+    "accuracy": 0.6528,
+    "recall": {
+      "Low": 0.7656,
+      "Medium": 0.3971,
+      "High": 0.743
+    },
+    "precision": {
+      "Low": 0.7211,
+      "Medium": 0.4711,
+      "High": 0.698
+    },
+    "support": {
+      "Low": 16503,
+      "Medium": 12151,
+      "High": 13830
+    },
+    "ordinal_mae": 0.3944,
+    "severe_error_rate": 0.0472,
+    "confusion_matrix_rows_true_cols_pred": [
+      [
+        12634,
+        2828,
+        1041
+      ],
+      [
+        3920,
+        4825,
+        3406
+      ],
+      [
+        966,
+        2588,
+        10276
+      ]
+    ]
+  },
+  "test_rows": 42484,
+  "provenance": {
+    "table_sha256": "52fb29978ee122fe34670d4084296429e02f37ecfbcfdc26e64e7f523bb0b88e",
+    "features_sha256": "dc1eee61c55a1453ea8c6590638245e3ad930c897332108d4f77c86999ee2801",
+    "model_sha256": "9654362b6bc44cc94595c1c8d37b021dbbdea86b3e020dcf126e7641294d80cf"
+  }
+}
