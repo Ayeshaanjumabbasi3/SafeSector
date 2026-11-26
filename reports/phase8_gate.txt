@@ -1,0 +1,7 @@
+Verified the saved event and coverage reports for 12 weekly steps.
+Verified coverage for every origin in the 52-week held-out year.
+One graph serves replay, forecast probabilities, patrol flags and response costs.
+Withholding actual counts preserves the forecast allocation and suppresses coverage.
+All three TreeSHAP contribution blocks recover raw scores (max error 8.88e-15).
+Mean model coverage 25.25% | Random 8.11% | Last week 19.57% | Training average 16.80%
+PHASE 8 PASSED

@@ -1,0 +1,26 @@
+CityMind-Risk Phase 8 weekly replay and explanation
+Origins 2025-10-27 through 2026-01-12 | 12 steps | 10 units | radius 1
+Mean observed incident coverage per week
+  Model-based allocation 25.25%
+  Random placement (200 trials) 8.11%
+  Last-week hotspots 19.57%
+  Training-average hotspots 16.80%
+Model-based coverage differences in percentage points
+  Compared with random placement (200 trials) +17.14
+  Compared with last-week hotspots +5.68
+  Compared with training-average hotspots +8.45
+Weeks with unreachable High cells 12 of 12
+Maximum response cost among reachable High cells 22.00 cost units
+TreeSHAP example for the final origin
+  Cell 882664c1a9fffff | Origin 2026-01-12 | Predicted High
+  High probability 99.81%
+  High class bias -1.9237 | Raw score from all contributions and bias +2.9356
+  Largest contributions in raw-score units
+    sum_12w +3.0293
+    sum_4w +0.6619
+    nbr_sum_4w +0.2291
+    road_km +0.2154
+    city_cnt_1w +0.1820
+    trend +0.1553
+    cnt_prev +0.1221
+    n_bar +0.0721
