@@ -1,0 +1,14 @@
+CityMind-Risk Phase 2 grid report
+Nodes require at least 5 incidents in history or training weeks.
+Resolution comparison uses training weeks only.
+Resolution | Nodes | Mean weekly incidents per cell | Empty cell-weeks | Low / Medium / High
+7 | 149 | 10.85 | 19.03% | 33.07% / 33.25% / 33.68%
+8 | 817 | 1.98 | 37.77% | 37.77% / 29.68% / 32.54%
+Selected H3 resolution: 8
+Recommended H3 resolution: 8 (prefer 8 when training emptiness is at most 60% and each class exceeds 5%).
+Selected resolution training emptiness: 37.77%
+Selected resolution smallest training class: 29.68%
+Nodes: 817 | Weeks: 461 | Panel rows: 376,637
+Incidents inside node cells: 728,440 / 728,577 (99.9812%)
+Weekly ties use average count rank divided by the number of nodes. The cut points are 1/3 and 2/3.
+Next-week count and level are shifted per cell. Both targets are missing from the final week.

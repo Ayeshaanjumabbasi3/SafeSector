@@ -1,0 +1,6 @@
+H3 resolution 8 | 817 cells | 461 weeks | 376,637 rows
+Share of incidents inside node cells: 99.9812%
+Weeks per split: history 12, train 342, gap 2, val 52, test 52, unlabeled 1
+Next-week targets respect both split gaps and end on the last observed Monday.
+Training risk levels: Low 37.77%, Medium 29.68%, High 32.54%
+PHASE 2 PASSED
