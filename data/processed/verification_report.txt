@@ -1,0 +1,25 @@
+PASS 01  Parquet schema matches the Phase 1 contract
+PASS 02  Nonempty dataset and report totals reconcile
+PASS 03  Incident IDs are present, positive and unique
+PASS 04  Incident dates are valid and fall in the retained window
+PASS 05  Coordinates are present and within Chicago's official city limits
+PASS 06  Every primary type is in the violent-crime allowlist
+PASS 07  Arrest and domestic flags are non-null Booleans
+PASS 08  Known community areas are in the range 1–77
+PASS 09  Each week starts at midnight on the incident's Monday
+PASS 10  Month, day and hour match the incident date
+PASS 11  All 461 Monday weeks are present
+PASS 12  History, train, validation, test, gap and unlabeled counts match the plan
+PASS 13  One-week gaps separate supervised splits and the final week is unlabeled
+13 PASS, 0 WARN, 0 FAIL
+Verified rows: 728,577
+Documented snapshot: 730,528 (-1,951 rows in this run)
+Weeks per split:
+  train: 342
+  val: 52
+  test: 52
+  history: 12
+  gap: 2
+  unlabeled: 1
+Raw CSV audited: 2,161,435 records with ordered IDs and in-window dates.
+PHASE 1 PASSED

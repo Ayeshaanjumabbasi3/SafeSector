@@ -1,0 +1,25 @@
+CityMind-Risk Phase 1 cleaning report
+Source: CPD, Crimes - 2001 to Present (Chicago Data Portal, ijzp-q8t2)
+Raw query dates: 2018-01-01 to 2026-11-16 (end exclusive, Chicago local time)
+Retained dates: 2018-01-01 to 2026-11-02 (end exclusive)
+Coordinate filter: Chicago's official city polygon, including its boundary (https://data.cityofchicago.org/resource/qqq8-j68g.geojson)
+Raw rows: 2,161,435
+Unparseable dates: 0
+Outside download window: 0
+Missing or out-of-range coordinates: 41,258
+Other crime types: 1,388,988
+Duplicate incident IDs: 0
+Final two excluded weeks: 2,612
+Final rows: 728,577
+First and last records: 2018-01-01 00:00:00 to 2026-11-01 23:57:00
+Retained incidents by year:
+2018: 87,133
+2019: 86,308
+2020: 77,491
+2021: 79,419
+2022: 81,223
+2023: 88,265
+2024: 88,157
+2025: 76,732
+2026: 63,849
+Use these run counts for the report. This run uses the city polygon, and the live portal may revise historical records.
