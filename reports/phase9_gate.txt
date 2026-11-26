@@ -1,0 +1,5 @@
+Verified input limits, forecast dates and community/cell selections.
+Verified the compact deployment table, road paths and training-average baseline.
+All six pages passed Streamlit AppTest using the saved LightGBM model.
+Verified map layers, invalid inputs, forecast-only allocation, multiplier changes and replay state.
+PHASE 9 PASSED (local application)
