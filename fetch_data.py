@@ -31,7 +31,7 @@ def read_csv(**query):
 
 
 def read_portal(url, content_type):
-    request = Request(url, headers={"Accept": content_type, "User-Agent": "CityMind-Risk/1.0"})
+    request = Request(url, headers={"Accept": content_type, "User-Agent": "SafeSector/1.0"})
     for attempt in range(5):
         try:
             with urlopen(request, timeout=60) as response:

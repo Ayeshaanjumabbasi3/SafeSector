@@ -1,4 +1,4 @@
-CityMind-Risk Phase 8 weekly replay and explanation
+Safe Sector Phase 8 weekly replay and explanation
 Origins 2025-10-27 through 2026-01-12 | 12 steps | 10 units | radius 1
 Mean observed incident coverage per week
   Model-based allocation 25.25%

@@ -1,4 +1,4 @@
-# CityMind-Risk: Phase Guide (start here)
+# Safe Sector: Phase Guide (start here)
 
 Phases 1–8 are implemented and verified with the real Chicago data. Phase 9 passed local app verification. Phase 10 includes automated tests, browser evidence, manual acceptance cases, and submission materials. The public deployment, team rehearsal, and course submission remain pending. Each phase **needs the files made by the previous phase**, and each ends with a **gate check**.
 
@@ -17,12 +17,12 @@ Phases 1–8 are implemented and verified with the real Chicago data. Phase 9 pa
 | 9 | `PHASE_09_Streamlit_App_and_Deployment.md` | everything above | `app.py`, `requirements.txt`, live URL | 3 Dec |
 | 10 | `PHASE_10_Testing_Report_Viva.md` | the running app | tests, evidence, report, slides, viva prep | 4-6 Dec |
 
-`00_CityMind-Risk_Project_Statement.md` is the Markdown version of the PDF statement.
+`00_Safe_Sector_Project_Statement.md` is the Markdown version of the PDF statement.
 
 ## Final folder structure
 
 ```
-citymind-risk/
+SafeSector/
   fetch_data.py  clean_data.py  verify_data.py  splits.py        (Phase 1)
   app.py  requirements.txt  requirements-dev.txt  README.md
   src/
@@ -44,7 +44,7 @@ citymind-risk/
 
 ## Rules for working through the phases
 
-1. Open a **new PowerShell window**, activate the venv, and always run from the project root (`citymind-risk`). Use `python -m src.<name>` to run files inside `src`.
+1. Open a **new PowerShell window**, activate the venv, and always run from the project root (`SafeSector`). Use `python -m src.<name>` to run files inside `src`.
 2. Run the previous phase's gate check first. If it fails, fix it before moving on.
 3. After every phase, `git commit`. Never commit `data/raw/`.
 4. Paste the output of each gate check into a notes file. These become your report's evidence.

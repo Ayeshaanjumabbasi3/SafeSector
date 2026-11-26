@@ -76,7 +76,7 @@ def local_road_extract(source, destination, bounds):
 def road_km(extract, boundary):
     """Measure physical drivable edges, after clipping to the city, by their midpoints."""
     print("Building OSMnx's driving network from the OSM extract.", flush=True)
-    with TemporaryDirectory(prefix="citymind-roads-") as work_dir:
+    with TemporaryDirectory(prefix="safe-sector-roads-") as work_dir:
         local = Path(work_dir) / "city-highways.osm.pbf"
         local_road_extract(extract, local, boundary.bounds)
         graph = ox.graph.graph_from_pbf(local, network_type="drive", retain_all=True)

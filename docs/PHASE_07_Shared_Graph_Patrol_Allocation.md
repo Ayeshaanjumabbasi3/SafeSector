@@ -311,7 +311,7 @@ python checks\check_phase7.py
 ## Be ready to explain (viva)
 
 - **Greedy maximum coverage:** at each of `k` rounds, choose the cell that adds the most *new* uncovered risk. Coverage of weighted elements is monotone and submodular (the more already covered, the less a new cell adds), and for such objectives greedy is guaranteed to reach at least `1 - 1/e` (about 63 percent) of the optimum.
-- **Why not an exact ILP or a genetic algorithm?** ILP is heavy to set up and unnecessary at this size; a GA is slower, random and harder to justify (that was the original CityMind brief's approach).
+- **Why not an exact ILP or a genetic algorithm?** ILP is heavy to set up and unnecessary at this size; a GA is slower, random and harder to justify (that was the original brief's approach).
 - **Local search:** a cheap improvement step; it can only keep or raise the objective.
 - **Dijkstra:** repeatedly settles the unvisited node with the smallest known distance; correct because all edge costs are positive (1.0 to 1.5). Multi-source means all patrol cells start at distance 0, so each cell gets the cost from its *nearest* patrol unit.
 - **Risk multipliers:** High-risk destination cells cost 1.5 to enter, so response times in dangerous areas are longer in the model.

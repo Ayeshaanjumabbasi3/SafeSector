@@ -1,4 +1,4 @@
-CityMind-Risk Phase 3 static feature report
+Safe Sector Phase 3 static feature report
 Report generated 2026-11-25
 Community areas: https://data.cityofchicago.org/d/igwz-8jzy
 ACS community area population estimates (2019–2023): https://data.cityofchicago.org/d/t68z-cikk

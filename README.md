@@ -1,6 +1,6 @@
-# SafeSector
+# Safe Sector
 
-SafeSector is the repository for CityMind-Risk, a Streamlit dashboard for weekly H3 risk forecasts and patrol coverage comparisons on the Chicago grid.
+Safe Sector is a Streamlit dashboard for weekly H3 risk forecasts and patrol coverage comparisons on the Chicago grid.
 
 ## Run locally
 
@@ -47,6 +47,6 @@ python -m pip install -r requirements-dev.txt
 python -m pytest -v
 ```
 
-See the [test run](test_log.txt), [project report](submission/CityMind-Risk_Report.pdf), [slides](submission/CityMind-Risk_Slides.pptx), and [viva sheet](submission/Viva_Cheat_Sheet.pdf).
+See the [test run](test_log.txt), [project report](submission/Safe_Sector_Report.pdf), [slides](submission/Safe_Sector_Slides.pptx), and [viva sheet](submission/Safe_Sector_Viva_Cheat_Sheet.pdf).
 
 See [the phase guide](docs/README_Phases.md) for source data, preprocessing and evaluation.

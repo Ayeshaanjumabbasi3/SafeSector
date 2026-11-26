@@ -1,4 +1,4 @@
-CityMind-Risk Phase 7 held-out week demonstration
+Safe Sector Phase 7 held-out week demonstration
 Origin 2025-10-27 | Target 2025-11-03 | Units 10 | Radius 1
 Shared grid 817 cells and 4,408 directed edges
 Expected risk covered by greedy 198.23, after swaps 198.23

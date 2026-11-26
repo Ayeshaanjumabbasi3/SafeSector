@@ -126,7 +126,7 @@ def clean(source=RAW_CSV, output_dir=PROCESSED, chunk_size=100_000, boundary_pat
             raise ValueError("The cleaning counts do not reconcile to a nonempty dataset.")
 
         lines = [
-            "CityMind-Risk Phase 1 cleaning report",
+            "Safe Sector Phase 1 cleaning report",
             "Source: CPD, Crimes - 2001 to Present (Chicago Data Portal, ijzp-q8t2)",
             f"Raw query dates: {START_DATE} to {RAW_END} (end exclusive, Chicago local time)",
             f"Retained dates: {START_DATE} to {CLEAN_END} (end exclusive)",

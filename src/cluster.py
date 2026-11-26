@@ -133,7 +133,7 @@ def build(requested_k=None):
     choice = (f"Selected K = {selected}, the highest silhouette among eligible candidates."
               if requested_k is None else f"Selected K = {selected} by explicit override.")
     report = "\n".join([
-        "CityMind-Risk Phase 4 neighborhood clustering",
+        "Safe Sector Phase 4 neighborhood clustering",
         f"Fit on {len(static):,} Phase 2 cells selected from history and training incident locations.",
         "Input columns are the seven static Phase 3 fields. The fit uses no weekly rows or crime labels.",
         "Apply log1p and StandardScaler before squared Euclidean K-Means with 10 seeded restarts.",

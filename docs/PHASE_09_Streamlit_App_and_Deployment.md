@@ -149,7 +149,7 @@ COLORS = {0: [70, 170, 90, 150], 1: [240, 190, 40, 170], 2: [210, 45, 40, 200]}
 PALETTE = [[31, 119, 180, 170], [255, 127, 14, 170], [44, 160, 44, 170], [148, 103, 189, 170],
            [140, 86, 75, 170], [227, 119, 194, 170], [127, 127, 127, 170], [23, 190, 207, 170]]
 
-st.set_page_config(page_title="CityMind-Risk", layout="wide")
+st.set_page_config(page_title="Safe Sector", layout="wide")
 
 
 @st.cache_resource
@@ -174,7 +174,7 @@ if "cg" not in st.session_state:                    # THE shared graph
 cg = st.session_state.cg
 
 # ---------------- sidebar ----------------
-st.sidebar.title("CityMind-Risk")
+st.sidebar.title("Safe Sector")
 page = st.sidebar.radio("Page", ["Overview", "Risk Map", "Predict a Cell", "Patrol Allocation",
                                  "Simulation", "Model Evaluation"])
 st.sidebar.markdown("**Risk multipliers (edge cost)**")
@@ -225,7 +225,7 @@ def map_df():
 
 # ---------------- pages ----------------
 if page == "Overview":
-    st.title("CityMind-Risk: Weekly Patrol Planner")
+    st.title("Safe Sector: Weekly Patrol Planner")
     st.write("Forecasts next-week violent-crime risk (High / Medium / Low) for every H3 hexagon of "
              "Chicago and allocates patrol units to cover as much predicted risk as possible. "
              "It supports human planners; it does not replace them.")
@@ -406,9 +406,9 @@ Create `requirements-dev.txt` with the extra offline packages (`geopandas`, `sha
 ```powershell
 git init
 git add app.py requirements.txt src models reports data/processed/app_table.parquet data/processed/cell_static.parquet data/processed/clusters.parquet checks tests README.md
-git commit -m "CityMind-Risk"
+git commit -m "Safe Sector"
 git branch -M main
-git remote add origin https://github.com/<your-user>/citymind-risk.git
+git remote add origin https://github.com/Ayeshaanjumabbasi3/SafeSector.git
 git push -u origin main
 ```
 

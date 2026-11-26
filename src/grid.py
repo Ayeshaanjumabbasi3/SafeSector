@@ -73,7 +73,7 @@ def build(output_dir=PROC, resolution=H3_RES):
     results = {}
     train_weeks = splits.index[splits.eq("train")]
     lines = [
-        "CityMind-Risk Phase 2 grid report",
+        "Safe Sector Phase 2 grid report",
         f"Nodes require at least {MIN_TRAIN_INCIDENTS} incidents in history or training weeks.",
         "Resolution comparison uses training weeks only.",
         "Resolution | Nodes | Mean weekly incidents per cell | Empty cell-weeks | Low / Medium / High",

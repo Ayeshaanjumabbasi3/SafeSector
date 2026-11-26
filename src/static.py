@@ -104,7 +104,7 @@ def build(extract=OSM_FILE, data_dir=PROC):
     with extract.open("rb") as source:
         checksum = file_digest(source, "sha256").hexdigest()
     lines = [
-        "CityMind-Risk Phase 3 static feature report",
+        "Safe Sector Phase 3 static feature report",
         f"Report generated {date.today().isoformat()}",
         f"Community areas: {BOUNDARY_SOURCE}",
         f"ACS community area population estimates ({year - 4}–{year}): {ACS_SOURCE}",

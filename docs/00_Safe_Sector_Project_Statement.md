@@ -1,4 +1,4 @@
-# CityMind-Risk
+# Safe Sector
 ### Spatio-Temporal Violent Crime Risk Forecasting and Patrol Allocation
 
 **Course:** Artificial Intelligence (AI2002), Semester Project, Fall 2026
@@ -12,7 +12,7 @@ National University of Computer and Emerging Sciences, School of Computing, Isla
 
 ## 1. Project Overview
 
-A large city has a fixed number of patrol officers and far more places that might need them. Reported violent crime is not spread evenly: it concentrates in particular neighbourhoods and shifts from week to week. You design and build **CityMind-Risk**, a decision-support system that learns from real incident records and helps a police planner decide where to place patrol units for the coming week.
+A large city has a fixed number of patrol officers and far more places that might need them. Reported violent crime is not spread evenly: it concentrates in particular neighbourhoods and shifts from week to week. You design and build **Safe Sector**, a decision-support system that learns from real incident records and helps a police planner decide where to place patrol units for the coming week.
 
 The city is modelled as a **hexagonal grid graph**. Every cell stores static properties (population density, nearby schools, bars and industrial land) and a dynamic risk level. A machine-learning pipeline forecasts the risk level of every cell for the next week and writes it back into the shared graph, where it acts as an additional travel-cost multiplier. A decision layer then allocates **10 patrol units** to cover as much predicted risk as possible.
 
@@ -152,7 +152,7 @@ For each component, justify your choice and compare it briefly with at least one
 
 ### Component 5: Decision Layer and Graph Integration, Patrol Allocation
 **Task.** Place 10 patrol units so as much predicted risk as possible is covered. A unit covers its own cell and every cell within r hops (r = 1 or 2). Cell risk score: P(Low)x1 + P(Medium)x2 + P(High)x3 (weights are a design choice to justify).
-**Technique.** Greedy maximum coverage (classic approximation with a proven guarantee), optionally refined with local-search swaps. **Alternatives.** Exact ILP (heavy, unnecessary at this size); genetic algorithm (the original CityMind brief; slower, harder to justify).
+**Technique.** Greedy maximum coverage (classic approximation with a proven guarantee), optionally refined with local-search swaps. **Alternatives.** Exact ILP (heavy, unnecessary at this size); genetic algorithm (the original brief; slower, harder to justify).
 **Graph use.** Risk multipliers change edge costs; Dijkstra gives the effective response cost from patrol cells to every other cell; report the worst case for High-risk cells.
 **Evaluation.** On each test week, the share of next week's actual incidents falling in covered cells, versus (a) random placement, (b) last week's ten hottest cells, (c) historical average hottest cells.
 
@@ -259,7 +259,7 @@ Every member must be able to explain the whole pipeline. With two members, combi
 
 ## 9. Scope, Ethics and Limitations
 
-**Scope and uniqueness.** CityMind-Risk forecasts violent-crime risk and allocates patrol units. It deliberately excludes ambulance dispatch, emergency routing, traffic-signal control, waste management and other topics other groups may have registered. Keep to the five components and justify any addition.
+**Scope and uniqueness.** Safe Sector forecasts violent-crime risk and allocates patrol units. It deliberately excludes ambulance dispatch, emergency routing, traffic-signal control, waste management and other topics other groups may have registered. Keep to the five components and justify any addition.
 
 **Predictive policing is sensitive.** Reported incidents reflect where police are present and what people report. A model trained on them can reinforce existing patterns, and more patrols can increase the incidents recorded. The report must discuss this feedback effect, state that the system supports human decisions and does not replace them, and explain why demographic composition is excluded.
 

@@ -167,7 +167,7 @@ def summarize(cg, model, feats, table, result):
     row = table.loc[table["week_start"].eq(origin) & table["cell"].eq(example)]
     contributions, bias = explain_row(model, row, feats, class_idx=2, top=len(feats))
     lines = [
-        "CityMind-Risk Phase 8 weekly replay and explanation",
+        "Safe Sector Phase 8 weekly replay and explanation",
         f"Origins {result['origin_week'].iloc[0]} through {result['origin_week'].iloc[-1]} | "
         f"{len(result)} steps | {result['patrol_units'].iloc[0]} units | radius {result['radius'].iloc[0]}",
         "Mean observed incident coverage per week",

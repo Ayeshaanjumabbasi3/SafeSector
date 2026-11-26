@@ -13,7 +13,7 @@
 - [Automated test log](../test_log.txt) with 53 passing tests.
 - [Manual acceptance cases](../reports/manual_test_cases.txt) with 13 scenarios and exact expected values.
 - [October patrol allocation screenshot](../reports/screenshots/10-october-allocation.png), [final forecast screenshot](../reports/screenshots/11-final-forecast.png), [invalid-input screenshot](../reports/screenshots/12-invalid-patrol-units.png), [cell explanation screenshot](../reports/screenshots/13-high-cell-shap.png), and [test-year coverage screenshot](../reports/screenshots/14-test-year-coverage.png).
-- [Project report](../submission/CityMind-Risk_Report.pdf), [slides](../submission/CityMind-Risk_Slides.pptx), and [viva sheet](../submission/Viva_Cheat_Sheet.pdf).
+- [Project report](../submission/Safe_Sector_Report.pdf), [slides](../submission/Safe_Sector_Slides.pptx), and [viva sheet](../submission/Safe_Sector_Viva_Cheat_Sheet.pdf).
 
 The local app passed verification. The public URL, every member's demo rehearsal, and GCR upload are pending.
 

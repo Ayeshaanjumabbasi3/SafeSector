@@ -1,4 +1,4 @@
-CityMind-Risk Phase 4 neighborhood clustering
+Safe Sector Phase 4 neighborhood clustering
 Fit on 817 Phase 2 cells selected from history and training incident locations.
 Input columns are the seven static Phase 3 fields. The fit uses no weekly rows or crime labels.
 Apply log1p and StandardScaler before squared Euclidean K-Means with 10 seeded restarts.

@@ -197,7 +197,7 @@ def summarize(validation, test, clusters, cells):
     weakest = min(model["recall"], key=model["recall"].get)
     worst_cluster = clusters["ordinal_mae"].idxmax()
     lines = [
-        "CityMind-Risk Phase 6 classifier evaluation",
+        "Safe Sector Phase 6 classifier evaluation",
         "The models use training weeks for fitting. LightGBM uses validation log loss for early "
         "stopping and validation macro-F1 to choose settings.",
         "Logistic regression gives a linear reference. Boosted trees can model nonlinear interactions "

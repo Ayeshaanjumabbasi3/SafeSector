@@ -1,4 +1,4 @@
-CityMind-Risk Phase 2 grid report
+Safe Sector Phase 2 grid report
 Nodes require at least 5 incidents in history or training weeks.
 Resolution comparison uses training weeks only.
 Resolution | Nodes | Mean weekly incidents per cell | Empty cell-weeks | Low / Medium / High

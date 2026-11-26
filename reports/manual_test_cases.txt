@@ -1,4 +1,4 @@
-CITYMIND-RISK | MANUAL ACCEPTANCE TESTS
+SAFE SECTOR | MANUAL ACCEPTANCE TESTS
 Run the app locally from the project root:
 .venv/bin/python -m streamlit run app.py --server.address=127.0.0.1 --server.port=8501 --server.headless=true
 Open http://127.0.0.1:8501.

@@ -63,7 +63,7 @@ def main(week=None, k=10, radius=1):
     worst = cg.worst_high_cost()
     worst_display = "unreachable" if worst == float("inf") else f"{worst:.2f} cost units"
     lines = [
-        "CityMind-Risk Phase 7 held-out week demonstration",
+        "Safe Sector Phase 7 held-out week demonstration",
         f"Origin {origin.date()} | Target {target.date()} | Units {k} | Radius {radius}",
         f"Shared grid {cg.G.number_of_nodes():,} cells and {cg.G.number_of_edges():,} directed edges",
         f"Expected risk covered by greedy {objective(cg, greedy, radius):.2f}, "

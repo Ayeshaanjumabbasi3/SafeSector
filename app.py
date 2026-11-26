@@ -1,4 +1,4 @@
-"""CityMind-Risk Streamlit dashboard."""
+"""Safe Sector Streamlit dashboard."""
 
 import json
 from dataclasses import dataclass
@@ -156,7 +156,7 @@ def show_map(cg, assets, shading="Risk", roads=False, coverage=False, key="city-
 def overview(assets):
     st.title("Chicago weekly patrol planning")
     st.write("Forecast next-week violent-crime risk by H3 cell and compare patrol coverage against three baselines. "
-             "CityMind-Risk supports human planning decisions.")
+             "Safe Sector supports human planning decisions.")
     cleaned = assets.metadata["clean_incidents"]
     raw = assets.metadata["raw_incidents"]
     model_f1 = assets.test["lightgbm"]["macro_f1"]
@@ -394,7 +394,7 @@ def model_evaluation(assets):
 
 
 def main():
-    st.set_page_config(page_title="CityMind-Risk", layout="wide")
+    st.set_page_config(page_title="Safe Sector", layout="wide")
     try:
         revision = ((PROC / "app_metadata.json").stat().st_mtime_ns,
                     (MODELS / "lgbm.joblib").stat().st_mtime_ns)
@@ -407,7 +407,7 @@ def main():
         st.session_state["city_revision"] = revision
     cg = st.session_state["cg"]
 
-    st.sidebar.title("CityMind-Risk")
+    st.sidebar.title("Safe Sector")
     st.sidebar.caption("Chicago weekly planning")
     page = st.sidebar.radio("Workspace", PAGES, label_visibility="collapsed", key="page")
     weeks = sorted(pd.Timestamp(week) for week in assets.table["week_start"].unique())
