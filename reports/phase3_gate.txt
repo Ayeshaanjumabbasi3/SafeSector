@@ -1,0 +1,14 @@
+817 static rows match the Phase 2 grid and coordinates.
+Population density matches the 2019–2023 ACS estimates and UTM polygon areas.
+All OSM categories populated | 6,934.42 km of roads in node cells.
+The local OpenStreetMap extract matches the recorded source checksum.
+Industrial hops verified for all cells | 1 unreachable.
+                 count     mean      std     min      25%      50%      75%       max
+pop_density      817.0  4723.43  2598.07  471.61  3057.91  4362.06  6090.29  12873.69
+n_school         817.0     1.27     1.42    0.00     0.00     1.00     2.00      8.00
+n_hospital       817.0     0.05     0.24    0.00     0.00     0.00     0.00      3.00
+n_bar            817.0     1.17     3.31    0.00     0.00     0.00     1.00     41.00
+n_industrial     817.0     1.00     1.83    0.00     0.00     0.00     1.00     13.00
+road_km          817.0     8.49     3.70    0.00     6.08     9.40    10.88     22.53
+industrial_hops  817.0     0.81     0.88    0.00     0.00     1.00     1.00      6.00
+PHASE 3 PASSED

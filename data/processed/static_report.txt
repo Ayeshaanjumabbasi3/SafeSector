@@ -1,0 +1,24 @@
+CityMind-Risk Phase 3 static feature report
+Report generated 2026-11-25
+Community areas: https://data.cityofchicago.org/d/igwz-8jzy
+ACS community area population estimates (2019–2023): https://data.cityofchicago.org/d/t68z-cikk
+OpenStreetMap places and industrial land use: © OpenStreetMap contributors, https://download.bbbike.org/osm/bbbike/Chicago/Chicago.osm.pbf
+OpenStreetMap driving-road network (OSMnx drive preset): © OpenStreetMap contributors, https://download.bbbike.org/osm/bbbike/Chicago/Chicago.osm.pbf
+OSM attribution: https://www.openstreetmap.org/copyright
+OSM extract SHA-256: 1eea3bcf274699f2098780851013add773688cbf0b3c14a677b12893bbf759bb
+Grid cells: 817 | Community areas represented: 77
+Centers assigned to the nearest polygon from outside its footprint: 71
+Cells without a graph path to industrial land: 1 (one hop beyond the maximum reachable distance)
+Density uses total ACS population divided by UTM polygon area in square kilometers. The ACS estimates allocate census geography to community areas. Other demographic fields are excluded.
+Each qualifying OSM object is counted at its representative point. Physical driving edges are counted once and clipped at the city boundary before midpoint assignment.
+The static source snapshots are reused for all modeled weeks, including historic weeks.
+Mapped object totals in node cells: n_school 1,038, n_hospital 39, n_bar 959, n_industrial 821
+Mapped physical road length in node cells: 6,934.42 km
+                 count     mean      std     min      25%      50%      75%       max
+pop_density      817.0  4723.43  2598.07  471.61  3057.91  4362.06  6090.29  12873.69
+n_school         817.0     1.27     1.42    0.00     0.00     1.00     2.00      8.00
+n_hospital       817.0     0.05     0.24    0.00     0.00     0.00     0.00      3.00
+n_bar            817.0     1.17     3.31    0.00     0.00     0.00     1.00     41.00
+n_industrial     817.0     1.00     1.83    0.00     0.00     0.00     1.00     13.00
+road_km          817.0     8.49     3.70    0.00     6.08     9.40    10.88     22.53
+industrial_hops  817.0     0.81     0.88    0.00     0.00     1.00     1.00      6.00
