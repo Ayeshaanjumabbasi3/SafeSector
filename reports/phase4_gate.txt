@@ -1,0 +1,5 @@
+Fit cohort and exports verified for 817 training-grid cells.
+Prediction replay matches every saved assignment at K = 6.
+Cluster sizes: 69, 246, 87, 290, 90, 35.
+Phase 5 static and cluster join preserves 365,199 usable weekly rows and all 6 one-hot columns.
+PHASE 4 PASSED (k = 6)

@@ -1,0 +1,26 @@
+CityMind-Risk Phase 4 neighborhood clustering
+Fit on 817 Phase 2 cells selected from history and training incident locations.
+Input columns are the seven static Phase 3 fields. The fit uses no weekly rows or crime labels.
+Apply log1p and StandardScaler before squared Euclidean K-Means with 10 seeded restarts.
+A candidate needs at least five cells per cluster. Among eligible candidates, the default chooses the highest silhouette and uses the smaller K to break ties.
+The inertia bend is at K = 5, with silhouette 0.3144.
+The best eligible silhouette is 0.3239 at K = 6.
+Compared with the elbow, the selected K changes silhouette by +0.0095 and inertia by -12.59%.
+Selected K = 6, the highest silhouette among eligible candidates.
+ k   inertia  silhouette  min_cluster_cells
+ 3 3659.8744      0.2967                 35
+ 4 2940.1657      0.3049                 35
+ 5 2493.5434      0.3144                 35
+ 6 2179.5302      0.3239                 35
+ 7 1977.9966      0.3017                 35
+ 8 1786.5249      0.2918                 35
+Profile names describe each cluster's strongest differences from the grid average in standardized log space. The table reports raw feature means.
+                                                              name  n_cells  pop_density  n_school  n_hospital  n_bar  n_industrial  road_km  industrial_hops
+cluster                                                                                                                                                      
+0            Lower population density and less driving-road length       69       597.37      0.30        0.00   0.38          0.81     3.99             1.14
+1              Closer to industrial land and more industrial sites      246      4562.22      1.28        0.00   0.33          2.54     8.90             0.00
+2        Less driving-road length and farther from industrial land       87      4937.35      0.21        0.00   0.10          0.03     2.62             1.69
+3          Fewer industrial sites and farther from industrial land      290      4636.79      1.52        0.00   0.30          0.00     9.89             1.23
+4              More nightlife venues and higher population density       90      7981.58      1.97        0.00   7.56          1.12    11.65             0.61
+5                     More hospitals and higher population density       35      5798.94      1.91        1.11   2.20          1.00     9.30             0.66
+K-Means gives a fixed number of types and reproducible prediction using the saved centers. DBSCAN could capture irregular groups and identify outliers, but requires density parameters and a separate rule for assigning new cells.
