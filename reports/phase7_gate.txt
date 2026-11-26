@@ -1,0 +1,5 @@
+Toy graph passed risk and cost updates, weighted coverage, local search, and Dijkstra checks.
+Real forecast matched Phase 6 probabilities for all 817 cells.
+Observed lags and ten patrol flags are stored on the shared graph.
+All three coverage baselines ran against the same graph and coverage radius.
+PHASE 7 PASSED

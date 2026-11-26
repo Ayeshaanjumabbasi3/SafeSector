@@ -1,0 +1,18 @@
+CityMind-Risk Phase 7 held-out week demonstration
+Origin 2025-10-27 | Target 2025-11-03 | Units 10 | Radius 1
+Shared grid 817 cells and 4,408 directed edges
+Expected risk covered by greedy 198.23, after swaps 198.23
+Share of observed next-week incidents covered
+  Model-based plan 24.08%
+  Random placement, mean of 200 trials 8.09%
+  Last-week hotspots 17.73%
+  Training-average hotspots 15.96%
+Predicted High cells 371 | Unreachable High cells 1
+Worst response cost to a High cell unreachable
+Worst response cost among reachable High cells 21.75 cost units
+Patrol cells 882664c1e7fffff, 882664c803fffff, 882664c8c9fffff, 882664c8d5fffff, 882664cc27fffff, 882664cc3bfffff, 882664cc4dfffff, 882664cd03fffff, 882664cdc3fffff, 882664cea7fffff
+Event log
+Step 1 | Forecast updated for 817 cells from origin 2025-10-27.
+Step 1 | Edge costs recomputed using the destination risk multipliers.
+Step 1 | Placed 10 units at radius 1.
+Step 1 | Next-week incident coverage measured at 24.08%.
